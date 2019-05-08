@@ -23,7 +23,7 @@ In the first week, we compared some different dating applications. Below you'll 
 * betrouwbaar
 * uitbreidende vragenlijst
 
-#Verliezers
+# Losers
 ## Ourtime
 * gratis tot 30 euro p/m
 * eigenlijk lexa, maar met een andere skin
