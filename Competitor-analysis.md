@@ -44,7 +44,7 @@ In the first week, we compared some different dating applications. Below you'll 
 * 10 euro p/m
 * specifiek (haarlengte)
 
-Next to this analysis, I personally have been using several dating apps to get a better idea of the competition and important factors in matching people. I've been using some dating apps myself and chose to also use a few of the applications that people around me have been using with most with positive results, respectively: Tinder, Bumble, Happn and OkCupid. Below I wrote down a few features in those that caught my eye.
+Next to this analysis, I personally have been using several dating apps to get a better idea of the competition and important factors in matching people. The first two I've been using myself for quite some time, For the last two I chose to use applications that people around me have been using most, respectively: Tinder, Bumble, Happn and OkCupid. Below I wrote down a few features that caught my eye.
 
 ## Tinder
 * gets you most matches since it's the most used platform.
