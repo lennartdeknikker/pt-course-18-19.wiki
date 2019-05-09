@@ -1,4 +1,4 @@
-These are the most common intentions people have been using dating apps with.
+These are the most common intentions people using dating apps have.
 
 People want
 * to get amused by looking at other people
